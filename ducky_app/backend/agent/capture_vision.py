@@ -18,6 +18,7 @@ _CAPTURE_TOOLS = frozenset(
         "fortnite_client_capture",
         "fortnite_client_move",
         "ducky_publish_private_version",
+        "umg_preview_image",
     }
 )
 _MAX_VISION_BYTES = 8 * 1024 * 1024

@@ -297,7 +297,7 @@ pub fn file_block(name: &str, text: &str, count_tokens: &dyn Fn(&str) -> i64, bu
 
 const CAPTURE_TOOLS: &[&str] = &[
     "take_high_res_screenshot", "blender_get_viewport_screenshot", "uefn_window_capture", "uefn_popups",
-    "fortnite_client_capture", "fortnite_client_move", "ducky_publish_private_version",
+    "fortnite_client_capture", "fortnite_client_move", "ducky_publish_private_version", "umg_preview_image",
 ];
 const MAX_VISION_BYTES: usize = 8 * 1024 * 1024;
 
